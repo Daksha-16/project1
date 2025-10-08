@@ -1,1 +1,3 @@
 My git assignment
+Title: Added initial files for Project1
+Description: This pull request adds the first version of Project1.
