@@ -1,4 +1,4 @@
-name: Java CI
+name: Project1 CI
 
 on:
   push:
@@ -14,18 +14,12 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v3
 
-    - name: Set up JDK
-      uses: actions/setup-java@v3
-      with:
-        distribution: 'temurin'  # Added
-        java-version: '17'
+    - name: Dummy Build Step
+      run: echo "No source files to compile"
 
-    - name: Build
-      run: javac Project1/*.java
+    - name: Test Step
+      run: echo "No tests available"
 
-    - name: Test
-      run: echo "Add your test commands here"
-
-    - name: Deploy
+    - name: Deploy Step
       if: github.ref == 'refs/heads/main'
       run: echo "Deploying project..."
